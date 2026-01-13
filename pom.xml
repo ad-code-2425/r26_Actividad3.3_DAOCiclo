@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example.hibernate</groupId>
-    <artifactId>demohibtoolsOneToOneFKExtraCol</artifactId>
+    <artifactId>demodaohibernate</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
