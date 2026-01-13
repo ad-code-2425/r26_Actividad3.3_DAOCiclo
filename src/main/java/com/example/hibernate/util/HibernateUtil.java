@@ -6,13 +6,7 @@ import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
 
 
 import com.example.hibernate.model.Ciclo;
-import com.example.hibernate.model.ComunidadAutonoma;
-import com.example.hibernate.model.ContactInfo;
-import com.example.hibernate.model.Direccion;
-import com.example.hibernate.model.Modulo;
-import com.example.hibernate.model.Profesor;
-import com.example.hibernate.model.Provincia;
-import com.example.hibernate.model.Tiposbasicos;
+
 
 public class HibernateUtil {
 
@@ -29,15 +23,9 @@ public class HibernateUtil {
 						.build();
 
             // Build SessionFactory using the service registry
-            sessionFactory = new org.hibernate.boot.MetadataSources(serviceRegistry)
-                  .addAnnotatedClass(Profesor.class)
-                  .addAnnotatedClass(Tiposbasicos.class)
-                  .addAnnotatedClass(Provincia.class)
-                  .addAnnotatedClass(Modulo.class)
-                  .addAnnotatedClass(ComunidadAutonoma.class)
-                  .addAnnotatedClass(Direccion.class)
+            sessionFactory = new org.hibernate.boot.MetadataSources(serviceRegistry)             
                     .addAnnotatedClass(Ciclo.class)
-                  .addAnnotatedClass(ContactInfo.class)
+                 
                     .buildMetadata()
                     .buildSessionFactory();
         } catch (Exception ex) {
